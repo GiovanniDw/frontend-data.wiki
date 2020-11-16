@@ -6,20 +6,27 @@
 
 ## The Contents of this Wiki
 
-### Project
+- **Project**   
+   [-Home](Home)   
+   [-The Assignment](The-Assignment)     
+   [-Concept](Concept)     
+   [-Feedback](Feedback-Project)   
 
-- [The Assignment](The-Assignment)  
-- [Concept](Concept)
+- **Documentation**   
+     
+   **Functional Programming**   
+   [-Survey Exersice](Survey-Exercise)   
+   [-Functional Patterns](Functional-Patterns.md)
+   
+   **Frontend Data**   
+   [-Dataviz Course 2018](Dataviz-Course-2018)   
+   [-D3js](D3js)   
 
-### Documentation
+- **Other**   
+   [-Logbook](Logbook)   
+   [-Feedback](Feedback)
 
-- [Survey Exercise](Survey-Exercise)  
-- [Functional Programming](Functional-Programming)
 
-### Other
-
-- [Logbook](Logbook)
-- [Feedback](Feedback)
 
 ## Deliverables
 
