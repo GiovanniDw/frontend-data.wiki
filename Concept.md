@@ -30,9 +30,9 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 #### Intresting Subjects
 
-- `Parkeeren` `Garages` `Betaal Methodes` `Tab & Go` `Moderner geworden?` `Verschil in regio's` `Parkeerkosten` `Capaciteit voor gehandicapten?`
+- `Parkeeren` `Garages` `Betaal Methodes` `Tab & Go` `Moderner geworden?` `Verschil in regio's` `Parkeerkosten` `Capaciteit voor gehandicapten?` `P+R`
 
-- `Milieu(zone?)` `Uitstoot` `Verschil in uitstoot door corona` `Minder uitstoot door millieu zones?` `Verschil parkeerkosten?` `Opgelopen kosten door milleuzone.`
+- `Milieu(zone?)` `Uitstoot` `Verschil in uitstoot door Corona` `Minder uitstoot door millieu zones?` `Verschil parkeerkosten?` `Opgelopen kosten door milleuzone.`
 
 #### Possibible Research Questions
 
@@ -46,14 +46,54 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
   - Wat zijn de parkeerkosten op een feestdag?
 - Heeft het aantal parkeerplaatsen invloed op de prijs?
 - Welke betaalmogelijkheden zijn er?
-
-#### Final Research Question
-
-- Wat is het beste moment om 
-   
 - Op welke speciale dag kun je het beste in een stad parkeren?
-- Op welke momentent is parkeren in een gebied ?
+- Op welke momentent is parkeren in een gebied het goedkoopst?
 
+## Concept: P&R
+> Park & Ride
+
+- Wat zijn de mogelijkheden voor P&R in verschillende steden?
+  - Hoeveel P&R parkeerplaatsen zijn er in een regio?  
+  - Zijn de P&R Parkeerplaatsen toegenomen?  
+  - Hoeveel capaciteit heeft een P&R parkeerplaats?  
+  - Is de capaciteit van P&R parkeerplaatsen toegenomen?  
+
+### API datasets I can use
+
+#### Geo PenR
+
+GEO Data laag met Park en Ride locaties.
+
+```url
+https://opendata.rdw.nl/resource/6wzd-evwu.json
+```
+
+ `areamanagerid` `number` AreaManagerId  
+ `areaid` `text` AreaId  
+ `location` `location` Location  
+ `areadesc` `text` AreaDesc  
+ `startdataarea` `number` StartDataArea  
+ `enddataarea` `number` EndDataArea  
+ `usageid` `text` UsageId  
+
+```javascript
+[
+  {
+    areadesc: "Park & Ride Stationsplein (Duivendrecht)",
+    areaid: "437_STAT",
+    areamanagerid: "2448",
+    enddataarea: "29991231",
+    location: {
+      latitude: "52.322572742",
+      longitude: "4.935731258"
+    },
+    startdataarea: "20131128",
+    usageid: "PARKRIDE"
+
+  },
+  {...}
+]
+```
 
 ### Datasets Open Parkeerdata
 
@@ -74,3 +114,4 @@ https://opendata.rdw.nl/resource/hpi4-mynq.json
 
 
 Endpoint: Parking Open
+
